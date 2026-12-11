@@ -204,8 +204,3 @@ npm run type-check
 - This project highlights practical full-stack ownership: database setup, API contracts, UI workflows, validation, and diagnostics.
 - It is designed to be understandable quickly by reviewers while still showing technical depth.
 
-## Next Steps
-
-- Further harden password storage and session security.
-- save hashed passwords to database instead of the password
-- Expand end-to-end coverage for complete scheduling and status-transition workflows.
